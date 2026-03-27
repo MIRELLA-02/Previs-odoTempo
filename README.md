@@ -1,2 +1,3 @@
 # Previs-odoTempo
-exercício HTML - previsão do tempo
+exercício de HTML com API - previsão do tempo
+
